@@ -67,13 +67,9 @@ uvx mcpo --port 9000  --config ./config.json
 And then you can add the tool to the Open Web UI. See https://docs.openwebui.com/openapi-servers/open-webui#step-2-connect-tool-server-in-open-webui .  
 
 Note the url should be http://localhost/mcp-server-uyuni as explained in https://docs.openwebui.com/openapi-servers/open-webui#-optional-using-a-config-file-with-mcpo
-<img width="1808" height="1061" alt="example_openwebui_gemini" src="https://github.com/user-attachments/assets/48840408-4c82-4dc7-ab23-47336d1f0596" />
+<img width="904" alt="example_openwebui_gemini" src="https://github.com/user-attachments/assets/48840408-4c82-4dc7-ab23-47336d1f0596" />
 
-<img width="1808" height="1061" alt="example_openwebui_gpt" src="https://github.com/user-attachments/assets/9a8ad883-f4c8-406e-9d5e-2ffd339643c2" />
-
-
-![OpenWeb UI with MCP Support with GPT 4 model](docs/example_openwebui_gpt.png)
-![OpenWeb UI with MCP Support with Gemini 2.0 flash model](docs/example_openwebui_gemini.png)
+<img width="904" alt="example_openwebui_gpt" src="https://github.com/user-attachments/assets/9a8ad883-f4c8-406e-9d5e-2ffd339643c2" />
 
 ### Testing Advanced Capabilities (Elicitation)
 
