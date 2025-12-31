@@ -94,7 +94,7 @@ Then, you can use `docker run -i --rm  --env-file .venv/config mcp-server-uyuni`
 
 To create a new release for `mcp-server-uyuni`, follow these steps.
 
-1. ** Create a release branch:** `git fetch upstream && git checkout upstream/main -b release-x.y.z`. Assuming upstream is the remote alias for the upstream git
+1. **Create a release branch:** `git fetch upstream && git checkout upstream/main -b release-x.y.z`. Assuming upstream is the remote alias for the upstream git
 2.  **Update Documentation (`README.md`):**
     *   Ensure the list of available tools under the "## Tools" section is current and reflects all implemented tools in `srv/mcp-server-uyuni/server.py`.
     *   Review and update any screenshots in the `docs/` directory and their references in this `README.md` to reflect the latest UI or functionality, if necessary.
@@ -112,7 +112,7 @@ To create a new release for `mcp-server-uyuni`, follow these steps.
         ```
     *   Review the generated `CHANGELOG.md` for accuracy and formatting.
     *   Commit the updated `CHANGELOG.md`.
-8. Push the branch and create a new Pull Request: `git push origin release-x.y.z` . Assuming origin is the remote alias for `git@github.com:uyuni-project/mcp-server-uyuni.git`.
+8. Push the branch and create a new Pull Request: `git push upstream release-x.y.z` . Assuming upstream is the remote alias for `git@github.com:uyuni-project/mcp-server-uyuni.git`.
 9. Update the list of issues at [https://github.com/uyuni-project/mcp-server-uyuni/issues](https://github.com/uyuni-project/mcp-server-uyuni/issues)
 10. ** DECISION POINT **: Look at the list of open issues and decide if it is "good enough" to release with this known issues. As a general rule, you need to understand what is more important: time vs quality. If this is a planned "beta" or "tech preview" or "prototype", unless the issues break an important feature you want to demonstrate, you should continue with the release, as time is more important at this point to get feedback asap. If this is the base for a supported product, then quality is more important and you should stop the release at this point.
 11. Merge into the main branch
