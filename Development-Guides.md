@@ -114,7 +114,7 @@ To create a new release for `mcp-server-uyuni`, follow these steps.
     *   Commit the updated `CHANGELOG.md`.
 8. Push the branch and create a new Pull Request: `git push upstream release-x.y.z` . Assuming upstream is the remote alias for `git@github.com:uyuni-project/mcp-server-uyuni.git`.
 9. Update the list of issues at [https://github.com/uyuni-project/mcp-server-uyuni/issues](https://github.com/uyuni-project/mcp-server-uyuni/issues)
-10. ** DECISION POINT **: Look at the list of open issues and decide if it is "good enough" to release with this known issues. As a general rule, you need to understand what is more important: time vs quality. If this is a planned "beta" or "tech preview" or "prototype", unless the issues break an important feature you want to demonstrate, you should continue with the release, as time is more important at this point to get feedback asap. If this is the base for a supported product, then quality is more important and you should stop the release at this point.
+10. **DECISION POINT**: Look at the list of open issues and decide if it is "good enough" to release with this known issues. As a general rule, you need to understand what is more important: time vs quality. If this is a planned "beta" or "tech preview" or "prototype", unless the issues break an important feature you want to demonstrate, you should continue with the release, as time is more important at this point to get feedback asap. If this is the base for a supported product, then quality is more important and you should stop the release at this point.
 11. Merge into the main branch
 12.  **Create Git Tag:** Create a new Git tag for the release (e.g., `git tag vX.Y.Z`). Follow [semantic versioning rules](https://semver.org/).
 ```
