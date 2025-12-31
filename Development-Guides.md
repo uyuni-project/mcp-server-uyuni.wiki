@@ -114,11 +114,11 @@ To create a new release for `mcp-server-uyuni`, follow these steps.
     *   Commit the updated `CHANGELOG.md`.
 8. Push the branch and create a new Pull Request: `git push origin release-x.y.z` . Assuming origin is the remote alias for `git@github.com:uyuni-project/mcp-server-uyuni.git`.
 7. Merge into the main branch
-8  **Create Git Tag:** Create a new Git tag for the release (e.g., `git tag vX.Y.Z`). Follow [semantic versioning rules](https://semver.org/).
-8. **Push Changes and Tags:** Push your commits (including the changelog update) and the new tag to the repository (e.g., `git push && git push --tags`).
-9.  **Automated Build and Push:** Pushing the tag to GitHub will automatically trigger the "Docker Publish" GitHub Action. This action builds the Docker image and pushes it to the GitHub Container Registry (`ghcr.io`) with tags for the specific version (e.g., `v0.3.0`) and major.minor (e.g., `v0.3`). Pushing to `main` will update the `latest` tag.
-10.  **Test the container:** Pull the newly published image from `ghcr.io` and run the tests in `TEST_CASES.md` against it.
+8.  **Create Git Tag:** Create a new Git tag for the release (e.g., `git tag vX.Y.Z`). Follow [semantic versioning rules](https://semver.org/).
+9. **Push Changes and Tags:** Push your commits (including the changelog update) and the new tag to the repository (e.g., `git push && git push --tags`).
+10.  **Automated Build and Push:** Pushing the tag to GitHub will automatically trigger the "Docker Publish" GitHub Action. This action builds the Docker image and pushes it to the GitHub Container Registry (`ghcr.io`) with tags for the specific version (e.g., `v0.3.0`) and major.minor (e.g., `v0.3`). Pushing to `main` will update the `latest` tag.
+11.  **Test the container:** Pull the newly published image from `ghcr.io` and run the tests in `TEST_CASES.md` against it.
     `docker run -i --rm --env-file .venv/config ghcr.io/uyuni-project/mcp-server-uyuni:VERSION` (replace VERSION with the new tag).
-11. Update the list of issues at [https://github.com/uyuni-project/mcp-server-uyuni/issues](https://github.com/uyuni-project/mcp-server-uyuni/issues)
-12. Write an Announcement text to be shared with email or social networks
-13. Announce it
+12. Update the list of issues at [https://github.com/uyuni-project/mcp-server-uyuni/issues](https://github.com/uyuni-project/mcp-server-uyuni/issues)
+13. Write an Announcement text to be shared with email or social networks
+14. Announce it
