@@ -113,12 +113,13 @@ To create a new release for `mcp-server-uyuni`, follow these steps.
     *   Review the generated `CHANGELOG.md` for accuracy and formatting.
     *   Commit the updated `CHANGELOG.md`.
 8. Push the branch and create a new Pull Request: `git push origin release-x.y.z` . Assuming origin is the remote alias for `git@github.com:uyuni-project/mcp-server-uyuni.git`.
-7. Merge into the main branch
-8.  **Create Git Tag:** Create a new Git tag for the release (e.g., `git tag vX.Y.Z`). Follow [semantic versioning rules](https://semver.org/).
-9. **Push Changes and Tags:** Push your commits (including the changelog update) and the new tag to the repository (e.g., `git push && git push --tags`).
-10.  **Automated Build and Push:** Pushing the tag to GitHub will automatically trigger the "Docker Publish" GitHub Action. This action builds the Docker image and pushes it to the GitHub Container Registry (`ghcr.io`) with tags for the specific version (e.g., `v0.3.0`) and major.minor (e.g., `v0.3`). Pushing to `main` will update the `latest` tag.
-11.  **Test the container:** Pull the newly published image from `ghcr.io` and run the tests in `TEST_CASES.md` against it.
+9. Update the list of issues at [https://github.com/uyuni-project/mcp-server-uyuni/issues](https://github.com/uyuni-project/mcp-server-uyuni/issues)
+10 ** DECISION POINT **: Look at the list of open issues and decide if it is "good enough" to release with this known issues. As a general rule, you need to understand what is more important: time vs quality. If this is a planned "beta" or "tech preview" or "prototype", unless the issues break an important feature you want to demonstrate, you should continue with the release, as time is more important at this point to get feedback asap. If this is the base for a supported product, then quality is more important and you should stop the release at this point.
+11. Merge into the main branch
+12.  **Create Git Tag:** Create a new Git tag for the release (e.g., `git tag vX.Y.Z`). Follow [semantic versioning rules](https://semver.org/).
+13. **Push Changes and Tags:** Push your commits (including the changelog update) and the new tag to the repository (e.g., `git push && git push --tags`).
+14.  **Automated Build and Push:** Pushing the tag to GitHub will automatically trigger the "Docker Publish" GitHub Action. This action builds the Docker image and pushes it to the GitHub Container Registry (`ghcr.io`) with tags for the specific version (e.g., `v0.3.0`) and major.minor (e.g., `v0.3`). Pushing to `main` will update the `latest` tag.
+15.  **Test the container:** Pull the newly published image from `ghcr.io` and run the tests in `TEST_CASES.md` against it.
     `docker run -i --rm --env-file .venv/config ghcr.io/uyuni-project/mcp-server-uyuni:VERSION` (replace VERSION with the new tag).
-12. Update the list of issues at [https://github.com/uyuni-project/mcp-server-uyuni/issues](https://github.com/uyuni-project/mcp-server-uyuni/issues)
-13. Write an Announcement text to be shared with email or social networks
-14. Announce it
+16. Write an Announcement text to be shared with email or social networks
+17. Announce it
