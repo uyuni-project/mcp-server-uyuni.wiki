@@ -1,4 +1,4 @@
-## Download and install
+## Install
 
 For downloading and installing [Gemini CLI](https://geminicli.com/), run Zypper if you are using openSUSE Linux, or review and use any of the recommended [installation options](https://geminicli.com/docs/get-started/installation/):
 
