@@ -48,8 +48,10 @@ Alternatively it can run locally against your Uyuni / MLM server (using `stdio` 
         "-e", "UYUNI_SERVER=...",
         "-e", "UYUNI_USER=...",
         "-e", "UYUNI_PASS=...",
-        "-e", "UYUNI_MCP_SSL_VERIFY=false",
-        "-e", "UYUNI_MCP_WRITE_TOOLS_ENABLED=true",
+        // Disable SSL cert validation
+        // "-e", "UYUNI_MCP_SSL_VERIFY=false",
+        // Enable write tools
+        // "-e", "UYUNI_MCP_WRITE_TOOLS_ENABLED=true",
         "ghcr.io/uyuni-project/mcp-server-uyuni:latest"
       ]
     }
