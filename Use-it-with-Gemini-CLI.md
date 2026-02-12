@@ -4,7 +4,6 @@ For downloading and installing [Gemini CLI](https://geminicli.com/), run Zypper 
 
 * Zypper: `zypper install gemini-cli`
 * NPM: `npm install -g @google/gemini-cli`
-* Sandboxed: `docker run --rm -it us-docker.pkg.dev/gemini-code-dev/gemini-cli/sandbox:latest`
 
 ## Configure
 
