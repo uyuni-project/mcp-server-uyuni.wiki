@@ -59,7 +59,7 @@ Alternatively it can run locally against your Uyuni / MLM server (using `stdio` 
 }
 ```
 
-For all the configuration options, please refer to the main [README file](https://github.com/uyuni-project/mcp-server-uyuni/blob/main/README.md). Environment variables given to `podman` via `args`, can also be defined in `~/.gemini/.env`.
+For all the configuration options, please refer to the main [README file](https://github.com/uyuni-project/mcp-server-uyuni/blob/main/README.md). Environment variables given to `podman` via `args` can also be defined in `~/.gemini/.env`.
 
 ## Run
 
