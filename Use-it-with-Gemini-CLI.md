@@ -12,7 +12,7 @@ Configuration is mainly done in `~/.gemini/settings.json`. There is different wa
 * `oauth-personal`: mainly for personal accounts, redirects to the browser for login
 * `gemini-api-key`: expects your API key defined as an environment variable (`GEMINI_API_KEY="..."`)
 
-API keys can generally be downloaded from [here](https://aistudio.google.com/api-keys). The examples here are using `oauth-personal`, you can change it to use your `gemini-api-key` in case you have a key in your `~/.gemini/.env` file like this.
+API keys can generally be downloaded from [here](https://aistudio.google.com/api-keys). The examples here are using `oauth-personal`, you can change it to use your `gemini-api-key` in case you have a key in your `~/.gemini/.env` file.
 
 This is how to configure it for an already running instance of the MCP server using HTTP (this is `~/.gemini/settings.json`):
 
