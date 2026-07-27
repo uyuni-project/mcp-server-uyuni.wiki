@@ -111,7 +111,8 @@ To create a new release for `mcp-server-uyuni`, follow these steps.
         ```bash
         npx conventional-changelog-cli -p conventionalcommits -i CHANGELOG.md -s
         ```
-    *   Review the generated `CHANGELOG.md` for accuracy and formatting.
+    *   Get the full commit history since latest tag with "git log vVERSION..HEAD", where VERSION is the last released version.
+    *   Ask gemini to review the CHANGELOG.md file with the commit history.
     *   Commit the updated `CHANGELOG.md`.
 8. **Push the branch and create a new Draft Pull Request** `git push upstream release-x.y.z` . Assuming upstream is the remote alias for `git@github.com:uyuni-project/**mcp-server-uyuni.git`.
 9. **Update the list of issues** at [https://github.com/uyuni-project/mcp-server-uyuni/issues](https://github.com/uyuni-project/mcp-server-uyuni/issues)
