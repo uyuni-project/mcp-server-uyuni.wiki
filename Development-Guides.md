@@ -104,6 +104,8 @@ To create a new release for `mcp-server-uyuni`, follow these steps.
 4.  **Commit Changes:** Commit all the updates to `README.md`, `TEST_CASES.md`, and any other changed files.
 5.  **Update version in pyproject.toml:** Use semantic versioning to set the new version.
 6.  **Update uv.lock:** Run `uv lock` to update uv.lock file with the version set in pyproject.toml
+6.  **Update release/packages/ files**:
+    * Update version and package dependencies in release/packages/mlm/python-mcp-server-mlm/python-mcp-server-mlm.spec
 7.  **Commit Changes:** Commit with message "Bump version to vX.Y.Z"
 7.  **Update CHANGELOG.md:**
     *   Generate the changelog using `conventional-changelog-cli`. If you don't have it installed globally, you can use `npx`.
